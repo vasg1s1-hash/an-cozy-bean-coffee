@@ -1,0 +1,322 @@
+
+
+/* 1. General Settings */
+
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+
+body {
+   font-family: Arial, Helvetica, sans-serif;
+   background-color: #fdf5e6;
+   color: #4a3b32;
+}
+
+
+
+
+/* 2. Header */
+
+
+header {
+   background-color: #6f4e37;
+   color: #fff8dc;
+   text-align: center;
+   padding: 40px 0;
+   border-bottom: 5px solid #4a3b32;
+}
+
+
+header p {
+   margin-top: 10px;
+   font-style: italic;
+}
+
+
+
+
+/* 3. Navigation */
+
+
+nav {
+   background-color: #8b5a2b;
+   text-align: center;
+   padding: 15px 0;
+   position: sticky;
+   top: 0;
+}
+
+
+nav a {
+   color: white;
+   margin: 0 20px;
+   text-decoration: none;
+   font-weight: bold;
+   text-transform: uppercase;
+}
+
+
+nav a:hover {
+   color: #ffd700;
+   border-bottom: 2px solid #ffd700;
+}
+
+
+
+
+/* 4. Main Sections */
+
+
+section {
+   background-color: white;
+   width: 80%;
+   padding: 25px;
+   margin: 30px auto;
+   border-radius: 12px;
+   box-shadow: 0 4px 8px lightgray;
+}
+
+
+h2 {
+   color: #6f4e37;
+   margin-bottom: 20px;
+   padding-bottom: 10px;
+   border-bottom: 2px dashed #d2b48c;
+}
+
+
+
+
+/* 5. About Us */
+
+
+#about img {
+   width: 100%;
+   height: 300px;
+   margin-bottom: 15px;
+   border-radius: 10px;
+   object-fit: cover;
+}
+
+
+#about p {
+   margin-bottom: 15px;
+}
+
+
+.features-list {
+   margin-left: 30px;
+}
+
+
+.features-list li {
+   margin-bottom: 15px;
+}
+
+
+
+
+/* 6. Main Menu */
+
+
+.menu-table {
+   width: 100%;
+   border-collapse: collapse;
+}
+
+
+.menu-table th {
+   background-color: aquamarine;
+   color: white;
+   padding: 15px;
+   border: 1px solid #d2b48c;
+}
+
+
+.menu-table td {
+   padding: 15px;
+   border: 1px solid burlywood;
+   text-align: center;
+}
+
+
+.menu-table tr:hover {
+   background-color: lightgoldenrodyellow;
+}
+
+
+
+
+/* 7. Best Sellers */
+
+
+.top-list {
+   margin-left: 30px;
+}
+
+
+.top-list li {
+   margin-bottom: 15px;
+}
+
+
+
+
+/* 8. Gallery */
+
+
+#gallery p {
+   margin-bottom: 20px;
+}
+
+
+#gallery img {
+   width: 30%;
+   height: 180px;
+   margin: 1%;
+   border-radius: 10px;
+   object-fit: cover;
+}
+
+
+
+
+/* 9. Opening Hours & Contact */
+
+
+#visit table {
+   width: 100%;
+   border-collapse: collapse;
+}
+
+
+#visit td {
+   padding: 15px;
+   border: 1px solid #d2b48c;
+}
+
+
+#visit td:first-child {
+   font-weight: bold;
+}
+
+
+#visit tr:hover {
+   background-color: aquamarine;
+}
+
+
+
+
+/* 10. Footer */
+
+
+footer {
+   background-color: #6f4e37;
+   color: wheat;
+   text-align: center;
+   padding: 25px 0;
+   margin-top: 30px;
+}
+
+
+footer p {
+   font-size: 14px;
+}
+
+
+
+
+/* 11. Tablet Responsive */
+
+
+@media (max-width: 768px) {
+   header {
+       padding: 25px 15px;
+   }
+
+
+   h1 {
+       font-size: 26px;
+   }
+
+
+   nav a {
+       display: inline-block;
+       margin: 5px 8px;
+       font-size: 13px;
+   }
+
+
+   section {
+       width: 90%;
+       padding: 15px;
+   }
+
+
+   #about img {
+       height: 220px;
+   }
+
+
+   #gallery img {
+       width: 44%;
+       height: 160px;
+       margin: 2%;
+   }
+
+
+   .menu-table th,
+   .menu-table td,
+   #visit td {
+       padding: 8px;
+       font-size: 13px;
+   }
+}
+
+
+
+
+/* 12. Mobile Responsive */
+
+
+@media (max-width: 480px) {
+   header h1 {
+       font-size: 22px;
+   }
+
+
+   nav a {
+       font-size: 12px;
+   }
+
+
+   section {
+       width: 94%;
+       padding: 12px;
+   }
+
+
+   #gallery img {
+       width: 100%;
+       height: 180px;
+       margin: 0 0 12px;
+   }
+
+
+   .menu-table th,
+   .menu-table td,
+   #visit td {
+       padding: 5px;
+       font-size: 11px;
+   }
+}
+
+
+
+
+
